@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="LED_KEY_FreeRTOS" targetName="LED_KEY_FreeRTOS" />
+      <config projectName="LED_KEY_FreeRTOS" targetName="FreeRTOS" />
+      <config projectName="LED_KEY_FreeRTOS" targetName="STM32_Drivers" />
+    </generated>
+  </component>
+  <component name="CMakeSettings" AUTO_RELOAD="true">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="false" CONFIG_NAME="Debug" />
+      <configuration PROFILE_NAME="Debug - Debug" ENABLED="true" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/Debug" />
+      <configuration PROFILE_NAME="RelWithDebInfo" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/RelWithDebInfo" />
+      <configuration PROFILE_NAME="Release" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/Release" />
+      <configuration PROFILE_NAME="MinSizeRel" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/MinSizeRel" />
+      <configuration PROFILE_NAME="RelWithDebInfo - RelWithDebInfo" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/RelWithDebInfo" />
+      <configuration PROFILE_NAME="Release - Release" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/Release" />
+      <configuration PROFILE_NAME="MinSizeRel - MinSizeRel" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/MinSizeRel" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fdf51ccd-7543-4420-8e2a-657c48e74a45" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_Keil_串口.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue(1)/LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/.mxproject" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue(1)/LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/.mxproject" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue(1)/LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/freertos.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue(1)/LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/freertos.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue(1)/LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/gpio.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue(1)/LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/gpio.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/.mxproject" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Inc/FreeRTOSConfig.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Inc/gpio.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Inc/main.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Inc/stm32f1xx_hal_conf.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Inc/stm32f1xx_it.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/freertos.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/gpio.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/main.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/stm32f1xx_hal_msp.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/stm32f1xx_hal_timebase_tim.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/stm32f1xx_it.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Core/Src/system_stm32f1xx.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/cmsis_armcc.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/cmsis_armclang.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/cmsis_compiler.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/cmsis_gcc.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/cmsis_iccarm.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/cmsis_version.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_armv8mbl.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_armv8mml.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm0.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm0plus.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm1.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm23.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm3.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm33.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm4.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_cm7.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_sc000.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/core_sc300.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/mpu_armv7.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/mpu_armv8.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/Include/tz_context.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/CMSIS/LICENSE.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_bus.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_cortex.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_dma.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_exti.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_gpio.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_pwr.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_rcc.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_system.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_utils.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.ioc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/JLinkLog.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/JLinkSettings.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS.uvguix.admin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS.uvoptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS.uvprojx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/ExtDll.iex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.axf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.build_log.htm" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.hex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.htm" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.lnp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS.sct" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/LED_KEY_FreeRTOS_LED_KEY_FreeRTOS.dep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/cmsis_os2.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/cmsis_os2.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/cmsis_os2.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/croutine.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/croutine.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/croutine.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/event_groups.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/event_groups.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/event_groups.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/freertos.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/freertos.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/freertos.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/gpio.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/gpio.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/gpio.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/heap_4.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/heap_4.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/heap_4.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/list.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/list.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/list.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/main.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/main.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/main.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/port.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/port.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/port.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/queue.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/queue.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/queue.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/startup_stm32f103xe.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/startup_stm32f103xe.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_cortex.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_cortex.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_cortex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_dma.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_dma.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_dma.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_exti.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_exti.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_exti.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_flash.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_flash.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_flash.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_flash_ex.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_flash_ex.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_flash_ex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_gpio.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_gpio.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_gpio.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_gpio_ex.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_gpio_ex.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_gpio_ex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_msp.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_msp.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_msp.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_pwr.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_pwr.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_pwr.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_rcc.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_rcc.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_rcc.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_rcc_ex.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_rcc_ex.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_rcc_ex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_tim.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_tim.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_tim.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_tim_ex.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_tim_ex.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_tim_ex.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_timebase_tim.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_timebase_tim.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_hal_timebase_tim.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_it.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_it.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stm32f1xx_it.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stream_buffer.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stream_buffer.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/stream_buffer.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/system_stm32f1xx.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/system_stm32f1xx.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/system_stm32f1xx.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/tasks.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/tasks.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/tasks.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/timers.crf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/timers.d" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/LED_KEY_FreeRTOS/timers.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/RTE/RTE_Components.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/startup_stm32f103xe.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/MDK-ARM/startup_stm32f103xe.s" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/croutine.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/StackMacros.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/list.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/message_buffer.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_prototypes.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/portable.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/queue.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/task.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/include/timers.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/list.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/port.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/queue.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/tasks.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Middlewares/Third_Party/FreeRTOS/Source/timers.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS/Readme.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../LED_KEY_FreeRTOS_流水灯.zip" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="CopilotChats">
+    <option name="panelChat">
+      <chat>
+        <option name="activeSessionId" value="25402896-3171-4d29-abaa-e7728dd3efd3" />
+        <option name="sessions">
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="e33e0e65-fc29-47c5-babb-90701d2219b2" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="status" value="Stopped" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="8e979eed-c266-44b0-bda4-0e6bedf214f5" />
+            <option name="modeId" value="Ask" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="c69eff80-1f28-4edf-a9a4-acdf2c4c7d91" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="cedad624-84fb-44f4-9d09-5ef4c7dafb9a" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="status" value="Completed" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="baf4762e-9068-4c4f-b0fd-c233ca897c3a" />
+            <option name="modeId" value="Ask" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="e8166ef6-8e64-4f9a-86cd-caddcdb5466a" />
+            <option name="modeId" value="Ask" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="25402896-3171-4d29-abaa-e7728dd3efd3" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+        </option>
+        <option name="type" value="PANEL" />
+      </chat>
+    </option>
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/Work_Place/Stm32_Clion/FreeRTOS_STUDY/Course/ck/LED_KEY_FreeRTOS" value="3Du6IzlKS9ewEIyTGOZMFdEgR4B" />
+      <entry key="_D:/Work_Place/Stm32_Clion/FreeRTOS_STUDY/Course/ck/LED_KEY_FreeRTOS/.idea" value="3Du6HORi2LclFTBhSDL3ok6rY8I" />
+      <entry key="_D:/Work_Place/Stm32_Clion/FreeRTOS_STUDY/Course/ck/LED_KEY_FreeRTOS_MessageQueue" value="3Du6QKl9WSxLjPs7yqXCOhQBR8s" />
+      <entry key="_D:/Work_Place/Stm32_Clion/FreeRTOS_STUDY/Course/ck/LED_KEY_FreeRTOS_MessageQueue/.idea" value="3Du6OxtNIN5q6y7r92QZV1It9OJ" />
+      <entry key="_D:/Work_Place/Stm32_Clion/FreeRTOS_STUDY/Course/ck/LED_KEY_FreeRTOS串口/.idea" value="3Du6ltU1xQACHkkdCeekZ0RR6ts" />
+      <entry key="_D:/Work_place/fzheng/LED_KEY_FreeRTOS_MessageQueue/LED_KEY_FreeRTOS" value="3DtXmNfm6axYyebX09UkVYRRtqE" />
+    </persistenceIdMap>
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="agent-panel" value="Auto" />
+      <entry key="chat-panel" value="Auto" />
+    </selectedModels>
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug - Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Blurredli&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Blurredli/FreeRTOS_STUDY.git&quot;,
+    &quot;accountId&quot;: &quot;fc983077-ab5f-4238-896f-c77b3de92565&quot;
+  }
+}</component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="1.3" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3DtXmNfm6axYyebX09UkVYRRtqE" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="LOCAL" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;OpenOCD 下载并运行.LED_KEY_FreeRTOS.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.west.config.association.type.startup.service&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.cidr.embedded.config&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="OpenOCD 下载并运行.LED_KEY_FreeRTOS">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FreeRTOS" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="LED_KEY_FreeRTOS" TARGET_NAME="FreeRTOS" CONFIG_NAME="Debug - Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LED_KEY_FreeRTOS" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="LED_KEY_FreeRTOS" TARGET_NAME="LED_KEY_FreeRTOS" CONFIG_NAME="Debug - Debug" RUN_TARGET_PROJECT_NAME="LED_KEY_FreeRTOS" RUN_TARGET_NAME="LED_KEY_FreeRTOS">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="STM32_Drivers" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="LED_KEY_FreeRTOS" TARGET_NAME="STM32_Drivers" CONFIG_NAME="Debug - Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LED_KEY_FreeRTOS" type="com.jetbrains.cidr.embedded.openocd.conf.type" factoryName="com.jetbrains.cidr.embedded.openocd.conf.factory" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="LED_KEY_FreeRTOS" TARGET_NAME="LED_KEY_FreeRTOS" CONFIG_NAME="Debug - Debug" version="1" RUN_TARGET_PROJECT_NAME="LED_KEY_FreeRTOS" RUN_TARGET_NAME="LED_KEY_FreeRTOS">
+      <openocd version="1" gdb-port="3333" telnet-port="4444" board-config="C:\DevEnv\stm32f1_stlink.cfg" reset-type="INIT" download-type="UPDATED_ONLY">
+        <debugger kind="GDB" isBundled="true" />
+      </openocd>
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="CMake 应用程序.LED_KEY_FreeRTOS" />
+      <item itemvalue="CMake 应用程序.FreeRTOS" />
+      <item itemvalue="CMake 应用程序.STM32_Drivers" />
+      <item itemvalue="OpenOCD 下载并运行.LED_KEY_FreeRTOS" />
+    </list>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="fdf51ccd-7543-4420-8e2a-657c48e74a45" name="更改" comment="" />
+      <created>1779102498155</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779102498155</updated>
+      <workItem from="1779102500053" duration="7069000" />
+      <workItem from="1779111513446" duration="2132000" />
+      <workItem from="1779119522890" duration="29000" />
+      <workItem from="1779119580782" duration="126000" />
+      <workItem from="1779119762664" duration="226000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

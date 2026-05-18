@@ -38,10 +38,12 @@
 
 /* USER CODE END 1 */
 
-/**
-  * @brief  配置GPIO引脚功能
-  * @note   配置引脚为模拟输入、数字输入、数字输出、事件输出或外部中断模式
-  * @retval None
+/** Configure pins as
+        * Analog
+        * Input
+        * Output
+        * EVENT_OUT
+        * EXTI
 */
 void MX_GPIO_Init(void)
 {
@@ -131,7 +133,7 @@ if (key > 0){
 	key2 |= KEY3;
   
   if (key == key2)
-	return key;	// ??????
+	return key;
   else
 	return 0;
 }

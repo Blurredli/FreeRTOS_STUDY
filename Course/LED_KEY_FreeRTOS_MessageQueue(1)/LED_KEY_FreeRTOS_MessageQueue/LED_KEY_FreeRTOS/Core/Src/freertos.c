@@ -59,30 +59,30 @@
   */
 /* USER CODE END Variables */
 /* Definitions for defaultTask */
-osThreadId_t defaultTaskHandle;           /* 默认任务句柄 */
+osThreadId_t defaultTaskHandle;
 const osThreadAttr_t defaultTask_attributes = {
-  .name = "defaultTask",                 /* 任务名称 */
-  .stack_size = 128 * 4,                 /* 任务栈大小: 512字节 */
-  .priority = (osPriority_t) osPriorityLow, /* 任务优先级: 低优先级 */
+  .name = "defaultTask",
+  .stack_size = 128 * 4,
+  .priority = (osPriority_t) osPriorityLow,
 };
 /* Definitions for TaskLED */
-osThreadId_t TaskLEDHandle;              /* LED控制任务句柄 */
+osThreadId_t TaskLEDHandle;
 const osThreadAttr_t TaskLED_attributes = {
-  .name = "TaskLED",                     /* 任务名称 */
-  .stack_size = 128 * 4,                 /* 任务栈大小: 512字节 */
-  .priority = (osPriority_t) osPriorityLow1, /* 任务优先级: 低+1优先级 */
+  .name = "TaskLED",
+  .stack_size = 128 * 4,
+  .priority = (osPriority_t) osPriorityLow1,
 };
 /* Definitions for TaskKey */
-osThreadId_t TaskKeyHandle;              /* 按键扫描任务句柄 */
+osThreadId_t TaskKeyHandle;
 const osThreadAttr_t TaskKey_attributes = {
-  .name = "TaskKey",                     /* 任务名称 */
-  .stack_size = 128 * 4,                 /* 任务栈大小: 512字节 */
-  .priority = (osPriority_t) osPriorityNormal, /* 任务优先级: 正常优先级 */
+  .name = "TaskKey",
+  .stack_size = 128 * 4,
+  .priority = (osPriority_t) osPriorityNormal,
 };
 /* Definitions for myQueue */
-osMessageQueueId_t myQueueHandle;        /* 消息队列句柄 */
+osMessageQueueId_t myQueueHandle;
 const osMessageQueueAttr_t myQueue_attributes = {
-  .name = "myQueue"                      /* 队列名称 */
+  .name = "myQueue"
 };
 
 /* Private function prototypes -----------------------------------------------*/
@@ -257,9 +257,10 @@ void StartTaskKey(void *argument)
   }
 }
   /* USER CODE END StartTaskKey */
-  /* USER CODE END StartTaskKey */
+}
 
 /* Private application code --------------------------------------------------*/
 /* USER CODE BEGIN Application */
 
 /* USER CODE END Application */
+
