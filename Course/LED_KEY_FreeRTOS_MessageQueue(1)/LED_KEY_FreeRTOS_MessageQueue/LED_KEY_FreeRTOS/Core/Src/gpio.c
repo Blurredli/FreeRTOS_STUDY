@@ -22,7 +22,13 @@
 #include "gpio.h"
 
 /* USER CODE BEGIN 0 */
-
+/**
+  * @brief  按键定义宏
+  * @note   KEY1~KEY3 分别对应三个按键的位掩码
+  */
+#define KEY1    (1 << 0)   /* 按键1 位掩码 */
+#define KEY2    (1 << 1)   /* 按键2 位掩码 */
+#define KEY3    (1 << 2)   /* 按键3 位掩码 */
 /* USER CODE END 0 */
 
 /*----------------------------------------------------------------------------*/
@@ -32,12 +38,10 @@
 
 /* USER CODE END 1 */
 
-/** Configure pins as
-        * Analog
-        * Input
-        * Output
-        * EVENT_OUT
-        * EXTI
+/**
+  * @brief  配置GPIO引脚功能
+  * @note   配置引脚为模拟输入、数字输入、数字输出、事件输出或外部中断模式
+  * @retval None
 */
 void MX_GPIO_Init(void)
 {
@@ -56,20 +60,20 @@ void MX_GPIO_Init(void)
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(L1_GPIO_Port, L1_Pin, GPIO_PIN_RESET);
 
-  /*Configure GPIO pins : PCPin PCPin PCPin */
+  /*Configure GPIO pins : K2_Pin K3_Pin K1_Pin */
   GPIO_InitStruct.Pin = K2_Pin|K3_Pin|K1_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
   GPIO_InitStruct.Pull = GPIO_PULLUP;
   HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
 
-  /*Configure GPIO pins : PDPin PDPin */
+  /*Configure GPIO pins : L3_Pin L2_Pin */
   GPIO_InitStruct.Pin = L3_Pin|L2_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(GPIOD, &GPIO_InitStruct);
 
-  /*Configure GPIO pin : PtPin */
+  /*Configure GPIO pin : L1_Pin */
   GPIO_InitStruct.Pin = L1_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
@@ -79,8 +83,14 @@ void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 2 */
+/**
+  * @brief  设置LED灯状态
+  * @param  dat: 8位数据，低3位分别控制L1、L2、L3
+  * @note   bit0 -> L1, bit1 -> L2, bit2 -> L3
+  *         对应位为1时LED亮，为0时LED灭
+  * @retval None
+*/
 void SetLeds(uint8_t dat) {
-// LED????,????,????,8????dat??8?
 HAL_GPIO_WritePin(L1_GPIO_Port, L1_Pin, 
 				 (dat & 0x01) ? GPIO_PIN_SET : GPIO_PIN_RESET);
 HAL_GPIO_WritePin(L2_GPIO_Port, L2_Pin, 
@@ -90,8 +100,17 @@ HAL_GPIO_WritePin(L3_GPIO_Port, L3_Pin,
 
 }
 
+/**
+  * @brief  扫描按键状态（带软件消抖）
+  * @note   支持K1、K2、K3三个按键的扫描
+  *         采用10ms软件消抖，防止抖动导致误触发
+  * @retval 返回按键状态位掩码
+  *         KEY1(0x01) - 按键1按下
+  *         KEY2(0x02) - 按键2按下
+  *         KEY3(0x04) - 按键3按下
+  *         0 - 无按键按下
+*/
 uint8_t ScanKey(void) {
-// ?????,K1~K4?????,K5?K6?????
 uint8_t key = 0;
 if (HAL_GPIO_ReadPin(K1_GPIO_Port, K1_Pin) == GPIO_PIN_RESET)	
   key |= KEY1;
@@ -102,7 +121,7 @@ if (HAL_GPIO_ReadPin(K3_GPIO_Port, K3_Pin) == GPIO_PIN_RESET)
 
 
 if (key > 0){
-  osDelay(10);		// ????10 ms??
+  osDelay(10);		// 软件消抖：延时10ms后再次检测
   uint8_t key2 = 0;
   if (HAL_GPIO_ReadPin(K1_GPIO_Port, K1_Pin) == GPIO_PIN_RESET)	
 	key2 |= KEY1;
